@@ -3,6 +3,7 @@
 export * from './Badge';
 export * from './Camera';
 export * from './Checkbox';
+export * from './Input';
 export * from './Map';
 export * from './Progress';
 export * from './Radio';

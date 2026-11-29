@@ -25,6 +25,7 @@ installed automatically as dependencies of this package.
 | `Badge` | Red-dot / count badge with `dot` mode and `maxCount` overflow |
 | `Camera` | Camera view built on vision-camera for scanning and capture |
 | `Checkbox` | Taro-style checkbox with controlled/uncontrolled modes and accent color |
+| `Input` | Taro-style text input with keyboard types, password mode, and `maxlength` |
 | `Map` | Map view for embedding native maps in mini-app pages |
 | `Progress` | Linear/circular progress with determinate and indeterminate modes |
 | `Radio` | Taro-style radio button with controlled/uncontrolled modes and accent color |
